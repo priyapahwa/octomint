@@ -1,0 +1,19 @@
+[default]
+owner = "priyapahwa"
+owner_type = "user"
+project = 1
+group_by = "status"
+include_body = true
+statuses = ["Todo", "In Progress"]
+
+[profiles.abc]
+owner = "org-name"
+owner_type = "org"
+project = 10
+include_body = true
+inherit_default = false
+labels = ["enhancement"]
+date-from = "2026-01-28"
+date-to = "2026-02-05"
+date-source = "updated"
+assignees = ["alice", "johndoe"]

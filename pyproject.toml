@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "octomint"
+version = "0.1.0"
+description = "Generate item notes from GitHub Projects v2."
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = [
+	"requests>=2.31.0",
+	"tomli>=2.0.1; python_version < '3.11'",
+	"python-dotenv>=1.0.1",
+]
+keywords = ["github", "projects", "agenda", "automation", "cli"]
+classifiers = [
+	"Programming Language :: Python :: 3",
+	"License :: OSI Approved :: MIT License",
+	"Operating System :: OS Independent",
+]
+
+[project.scripts]
+octomint = "octomint.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["octomint*"]
